@@ -14,6 +14,7 @@ if CheckIfNearCar(25, policecar) == true #pseudo code
    TriggerClientEvent('nocarjack:skipThisFrame', 25, 3500) #This will allow ID 25 to enter any car for 3.5seconds
 end
 ```
+:information_source: The event must be registered and added as a handler (`RegisterServerEvent` and `AddEventHandler`)
 
 **Another example :**
 

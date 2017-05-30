@@ -1,10 +1,12 @@
-:warning: **I highly recommend you to try it on a dev server before trying to apply it on your existing server.**
+:warning: **It is highly recommended to perform tests on a dev server before trying to apply it on your existing server.**
 
+### General information
 A vehicle can only be stolen if the current player's random luck is greater than 90%.
 The player's last driven vehicle is always saved, so you don't have to trigger events all the time.
 
-To skip a vehicle check for a player, you must trigger an event called ```nocarjack:skipThisFrame``` with the specified player ID. This will make him able to enter any car for x miliseconds, so make sure to check server-side if your player is near the car you want him to enter!
+To skip a vehicle check for a player, you must trigger an event called ```nocarjack:skipThisFrame``` with the specified _player ID_. This will make him able to enter any car for _x miliseconds_, so make sure to check server-side if your player is near the car you want him to enter!
 
+### Code in action
 **Example (server.lua) :** 
 
 - A random player (ID : 45) can not enter police cars or steal cars without having a luck greater than 90%

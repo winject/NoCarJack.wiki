@@ -1,4 +1,4 @@
-:warning: **It is highly recommended to perform tests on a dev server before trying to apply it on your existing server.**
+:warning: **It is highly recommended to perform tests on a dev server before trying to apply it on a public-opened server.**
 
 ### General information
 A vehicle can only be stolen if the current player's random luck is greater than 90%.

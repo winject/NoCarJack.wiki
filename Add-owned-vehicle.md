@@ -1,5 +1,3 @@
-Add an owned vehicle 
----
 ### Description
 Adds an owned vehicle that won't be locked for the player.
 This event must be only used if the player needs special vehicules.
